@@ -4,7 +4,7 @@
     
 ![Profile view counter](https://komarev.com/ghpvc/?username=your-github-beast-dazai&label=visitors)
   
-<img width="1080" height="1080" alt="Image" src="https://github.com/user-attachments/assets/029d0063-954c-4838-b7fc-6c48be8bd1b8" />
+<img width="1080" height="1080" alt="Image" src="https://i.pinimg.com/originals/93/a8/fc/93a8fcb0e5de8a2182311777d6e73097.gif" />
 
 
 
